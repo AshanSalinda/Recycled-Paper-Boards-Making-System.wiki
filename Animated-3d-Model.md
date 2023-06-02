@@ -2,4 +2,4 @@
 
 > [View Design](https://sketchfab.com/models/2e2daed13b394b8d83d11644d68d7fc8/embed)
 
-> [Download Model](https://github.com/AshanSalinda/Hardware-Project/files/11301549/3D.model.zip)
+> [Download 3D Model](https://github.com/AshanSalinda/Hardware-Project/files/11301549/3D.model.zip)
